@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\VS Repos\\QuizAppWPF\\QuizAppWPF.csproj": {}
+    "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 7\\QuizAppWPF\\QuizAppWPF.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\VS Repos\\QuizAppWPF\\QuizAppWPF.csproj": {
+    "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 7\\QuizAppWPF\\QuizAppWPF.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\VS Repos\\QuizAppWPF\\QuizAppWPF.csproj",
+        "projectUniqueName": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 7\\QuizAppWPF\\QuizAppWPF.csproj",
         "projectName": "QuizAppWPF",
-        "projectPath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\VS Repos\\QuizAppWPF\\QuizAppWPF.csproj",
+        "projectPath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 7\\QuizAppWPF\\QuizAppWPF.csproj",
         "packagesPath": "C:\\Users\\Rasya Nur\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\VS Repos\\QuizAppWPF\\obj\\",
+        "outputPath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 7\\QuizAppWPF\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Rasya Nur\\AppData\\Roaming\\NuGet\\NuGet.Config",

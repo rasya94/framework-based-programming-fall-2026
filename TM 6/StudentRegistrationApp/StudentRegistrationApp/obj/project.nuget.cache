@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "/dTBTluieaM=",
+  "dgSpecHash": "ieSQXUyp0g4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\VS Repos\\StudentRegistrationApp\\StudentRegistrationApp\\StudentRegistrationApp.csproj",
+  "projectFilePath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 6\\StudentRegistrationApp\\StudentRegistrationApp\\StudentRegistrationApp.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Rasya Nur\\.nuget\\packages\\microsoft.bcl.cryptography\\9.0.18\\microsoft.bcl.cryptography.9.0.18.nupkg.sha512",
     "C:\\Users\\Rasya Nur\\.nuget\\packages\\microsoft.data.sqlclient\\7.1.1\\microsoft.data.sqlclient.7.1.1.nupkg.sha512",

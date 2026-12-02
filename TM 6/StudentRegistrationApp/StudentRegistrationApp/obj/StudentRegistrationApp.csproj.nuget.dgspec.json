@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\VS Repos\\StudentRegistrationApp\\StudentRegistrationApp\\StudentRegistrationApp.csproj": {}
+    "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 6\\StudentRegistrationApp\\StudentRegistrationApp\\StudentRegistrationApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\VS Repos\\StudentRegistrationApp\\StudentRegistrationApp\\StudentRegistrationApp.csproj": {
+    "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 6\\StudentRegistrationApp\\StudentRegistrationApp\\StudentRegistrationApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\VS Repos\\StudentRegistrationApp\\StudentRegistrationApp\\StudentRegistrationApp.csproj",
+        "projectUniqueName": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 6\\StudentRegistrationApp\\StudentRegistrationApp\\StudentRegistrationApp.csproj",
         "projectName": "StudentRegistrationApp",
-        "projectPath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\VS Repos\\StudentRegistrationApp\\StudentRegistrationApp\\StudentRegistrationApp.csproj",
+        "projectPath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 6\\StudentRegistrationApp\\StudentRegistrationApp\\StudentRegistrationApp.csproj",
         "packagesPath": "C:\\Users\\Rasya Nur\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\VS Repos\\StudentRegistrationApp\\StudentRegistrationApp\\obj\\",
+        "outputPath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 6\\StudentRegistrationApp\\StudentRegistrationApp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Rasya Nur\\AppData\\Roaming\\NuGet\\NuGet.Config",

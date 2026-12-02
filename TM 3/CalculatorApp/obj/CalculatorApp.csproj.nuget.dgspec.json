@@ -1,25 +1,27 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\TM 3\\CalculatorApp\\CalculatorApp.csproj": {}
+    "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 3\\CalculatorApp\\CalculatorApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\TM 3\\CalculatorApp\\CalculatorApp.csproj": {
+    "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 3\\CalculatorApp\\CalculatorApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\TM 3\\CalculatorApp\\CalculatorApp.csproj",
+        "projectUniqueName": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 3\\CalculatorApp\\CalculatorApp.csproj",
         "projectName": "CalculatorApp",
-        "projectPath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\TM 3\\CalculatorApp\\CalculatorApp.csproj",
+        "projectPath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 3\\CalculatorApp\\CalculatorApp.csproj",
         "packagesPath": "C:\\Users\\Rasya Nur\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\TM 3\\CalculatorApp\\obj\\",
+        "outputPath": "C:\\Users\\Rasya Nur\\Documents\\KULIAH\\SEMESTER\\5\\PBKK\\git repo\\framework-based-programming-fall-2026\\TM 3\\CalculatorApp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Rasya Nur\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Rasya Nur\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0-windows"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
