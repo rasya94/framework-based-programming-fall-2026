@@ -45,6 +45,6 @@
 > 💻 [GitHub Repository](./TM%2013)  
 > 📄 [Blogspot](https://5025241239.blogspot.com/2026/12/pbkk-tm-13.html)  
 ### KUIS CodeIgniter
-> Membuat "Halo Bro" Dengan Laravel : Menampilkan Pesan Halo Bro  
+> TIKETIN merupakan aplikasi berbasis web dengan arsitektur client-server menggunakan CodeIgniter 4  
 > 💻 [GitHub Repository](./KUIS%20CI)  
 > 📄 [Blogspot](https://5025241239.blogspot.com/2026/12/pbkk-tm-14.html)  
